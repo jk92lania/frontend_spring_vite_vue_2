@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example.vue</groupId>
-	<artifactId>spring-vueEx-1</artifactId>
+	<artifactId>spring-vueEx-2</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<packaging>war</packaging>
-	<name>spring-vueEx-1</name>
+	<name>spring-vueEx-2</name>
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>
